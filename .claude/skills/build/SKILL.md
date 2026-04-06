@@ -3,11 +3,11 @@ name: build
 description: 현재 활성 슬라이스의 스펙 문서를 기반으로 engineer 에이전트를 호출하여 레이어 순서대로 코드를 생성하는 스킬
 ---
 
-engineer 에이전트를 사용하여 아래 작업을 수행하세요.
+generator 에이전트를 사용하여 아래 작업을 수행하세요.
 
 ## 역할
 
-`docs/specs/active/` 아래의 스펙 문서를 engineer 에이전트에게 전달하여 코드를 생성합니다.
+`docs/specs/active/` 아래의 스펙 문서를 generator 에이전트에게 전달하여 코드를 생성합니다.
 
 ## 실행 방법
 
@@ -26,4 +26,4 @@ engineer 에이전트를 사용하여 아래 작업을 수행하세요.
 </use_agent>
 ```
 
-engineer 에이전트가 생성한 결과를 그대로 사용자에게 전달하세요.
+generator 에이전트가 생성한 결과를 그대로 사용자에게 전달하세요.

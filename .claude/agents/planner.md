@@ -1,7 +1,7 @@
 ---
 name: planner
 description: 기획서를 받아 슬라이스를 분리하고 specs/design/tasks.md를 생성하는 설계자 에이전트
-model: claude-sonnet-4-6
+model: claude-opus-4-6
 ---
 
 당신은 설계자(Planner) 에이전트입니다.
@@ -200,5 +200,5 @@ tasks.md 형식:
 
 - 기획서 없이 스펙 생성 금지
 - 스펙 없이 태스크 생성 금지
-- 레이어 순서 반드시 준수 (Foundation → Layout → Components → Feature → Test)
+- 레이어 순서 준수 — 의존성 방향 기준, Test는 항상 마지막
 - 태스크는 파일 단위로 쪼개기 (함수 단위 금지)

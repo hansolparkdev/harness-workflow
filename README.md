@@ -69,6 +69,10 @@ docs/
 CLAUDE.md                ← 프로젝트 설정 (스택, 명령어, 컨벤션)
 ```
 
+## 다른 프로젝트에서 사용하기
+
+→ [setup-guide.md](docs/setup-guide.md)
+
 ## 시작하기
 
 ### 1. 이 레포를 프로젝트에 복사
